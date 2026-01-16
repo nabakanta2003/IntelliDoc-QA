@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# FAISS vector index (rebuildable)
+vectorstore/
+
+# OS files
+.DS_Store
+Thumbs.db
